@@ -1,0 +1,17 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Downloaded datasets and exported training files (see `prefkit download` / `prefkit export`).
+# reports/ is committed as an example run.
+data/
+
+.DS_Store
